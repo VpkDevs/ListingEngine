@@ -88,7 +88,7 @@ Expected results:
 - Security headers (`X-Content-Type-Options: nosniff`, `X-Frame-Options: DENY`, `Referrer-Policy: strict-origin-when-cross-origin`, `Permissions-Policy`) + immutable asset caching
 
 **Option A — Vercel Dashboard (Zero-Config Git Import):**
-1. Go to [vercel.com/new](https://vercel.com/new) and import `VpkDevs/listing-engine`.
+1. Go to [vercel.com/new](https://vercel.com/new) and import `VpkDevs/flipkit-pro`.
 2. Leave **Root Directory** as `.` (repository root) — Vercel reads `vercel.json` automatically.
 3. No environment variables are required. Click **Deploy**.
 
@@ -106,7 +106,7 @@ npx vercel --prod
 
 **Option A — Netlify Dashboard:**
 1. Go to [app.netlify.com](https://app.netlify.com) → **Add new site** → **Import an existing project**.
-2. Select `VpkDevs/listing-engine`. Netlify auto-detects `netlify.toml`.
+2. Select `VpkDevs/flipkit-pro`. Netlify auto-detects `netlify.toml`.
 3. No environment variables are required. Click **Deploy site**.
 
 **Option B — Netlify CLI:**
@@ -162,7 +162,7 @@ What is **ready right now**:
 - Production deployment configs (`vercel.json`, `netlify.toml`, `Dockerfile`, `.dockerignore`, `docker/nginx.conf.template`, `.env.example`, `.github/workflows/ci.yml`) committed and verified.
 
 Remaining **external owner steps** (cannot be done inside the git repo):
-1. **Connect a hosting account:** Import `VpkDevs/listing-engine` in Vercel or Netlify (or push the Docker image to your container host) and trigger the first production deploy.
+1. **Connect a hosting account:** Import `VpkDevs/flipkit-pro` in Vercel or Netlify (or push the Docker image to your container host) and trigger the first production deploy.
 2. **Optional custom domain:** Attach your custom domain and DNS records in Vercel/Netlify once live.
 3. **Optional personal AI key:** Open the live app → **AI Settings** → paste your own Google Gemini API key if you want to use "Enhance with AI" (each user brings their own key).
 4. **Future product scope (not built yet):** FlipKit Pro currently stores all data locally in browser `localStorage` and exports via copy/paste or CSV. Cloud sync, user accounts, database persistence (`lib/db`), and direct eBay OAuth posting are **not implemented** — no backend or database needs to be provisioned until you build those features.
